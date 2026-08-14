@@ -10,9 +10,9 @@ series: Trinitatiszeit 2022
 summary: "\"Lasst euer Licht leuchten vor den Menschen.\" Dieser Auftrag Gottes wird nicht nur durch Stars und Größen erfüllt, sondern oft gerade durch die ganz kleinen, scheinbar unbedeutenden Beiträge vieler Einzelner. Wo Menschen aus dem Vertrauen auf Gott heraus aus Liebe zu ihm handeln, da macht das Evangelium das Dunkel um uns hell."
 source: pfarrplaner
 source_id: "297@www.pfarrplaner.de"
-cover: cover.jpg
+cover: kleingeld-und-kleine-lichter.jpg
 cover_alt: "Titelbild zur Predigt \"Kleingeld und kleine Lichter\"."
-audio: audio.mp3
+audio: kleingeld-und-kleine-lichter.mp3
 audio_duration: "13:24"
 legacy_id: 297
 events:
